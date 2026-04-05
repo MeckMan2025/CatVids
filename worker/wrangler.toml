@@ -1,0 +1,19 @@
+name = "cat-vids"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+workers_dev = true
+
+# Custom domain
+routes = [
+  { pattern = "catvids.meckman.org", custom_domain = true }
+]
+
+# Static assets (app icons served directly)
+[assets]
+directory = "./public"
+binding = "ASSETS"
+
+# R2 bucket binding
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "cat-vids"

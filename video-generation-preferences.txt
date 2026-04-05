@@ -1,0 +1,77 @@
+VIDEO GENERATION PREFERENCES
+=============================
+Owner: Andrew Meckley
+Last updated: 2026-04-05
+
+API & MODEL
+-----------
+- API: Google Veo 3.1 via Gemini API (@google/genai SDK)
+- Default model: veo-3.1-lite-generate-preview (cheapest at $0.05/sec 720p)
+- Use veo-3.1-fast-generate-preview ONLY when a reference image is needed for visual consistency
+- API key is in .env as GOOGLE_API_KEY
+
+GENERATION PARAMETERS
+---------------------
+- durationSeconds: Must be a NUMBER, not a string. Valid values: 4, 6, 8
+- Default duration: 8
+- aspectRatio: "16:9" for landscape, "9:16" for TikTok/Reels/Shorts vertical
+- resolution: "720p" (default), "1080p", or "4k"
+- Output format: MP4
+
+REFERENCE IMAGES (image-to-video)
+---------------------------------
+- Only supported on Fast model, NOT Lite
+- Pass as: image: { imageBytes: base64String, mimeType: "image/png" }
+- Use when the same subject must appear consistently across multiple clips
+- Can provide up to 3 asset images per generation
+
+AUDIO PROMPTING
+---------------
+- Veo 3.1 generates synchronized audio (speech, SFX, ambient) from the prompt
+- By default, Veo balances audio equally — speech tends to dominate
+- To make mechanical/engine/environmental sounds the PRIMARY audio:
+  * Be extremely explicit: "The audio is 90 percent loud [sound description]"
+  * Use visceral comparisons: "like standing next to a top fuel dragster"
+  * Add physical impact: "deafening and overpowering, rattling the camera"
+  * Push speech to background: "Very faintly almost inaudible beneath the extreme [sound], a tinny distant voice murmurs:"
+- Standard phrasing like "dominant audio" is NOT aggressive enough for Veo
+
+VISUAL PROMPTING
+----------------
+- To keep a subject as the hero: "fills the frame", "dominates the entire frame", "hero subject"
+- Use tight framing: close-up, low angle, tight tracking shot
+- Background elements: "soft in the background"
+- Always end prompts with "Photorealistic" or "Photorealistic cinematic"
+
+SAFETY FILTER GOTCHAS
+---------------------
+- Veo rejects prompts with real people's names (treats them as celebrity references)
+- Workaround: Use character/vehicle/brand names instead of personal names
+- If a generation returns raiMediaFilteredReasons, remove the name and retry
+
+STITCHING MULTIPLE CLIPS
+-------------------------
+- Do NOT use Remotion's <Video> component to stitch clips — causes jittery playback
+- Use ffmpeg with xfade/acrossfade filters instead
+- Always normalize all clips to identical format before stitching:
+  * Same framerate (Veo outputs 24fps)
+  * Same resolution
+  * Same pixel format (yuv420p)
+  * Same audio format (AAC 48kHz stereo)
+- Use Remotion only for title cards, intro/outro slides, and overlay graphics
+- Crossfade duration: 0.5 seconds works well
+
+REMOTION PROJECT
+----------------
+- Located at ~/Remotion/
+- Has remotion-dev/skills installed for best practices
+- Use for animated title cards, lower thirds, intro/outro slides
+- Render slides from Remotion, then assemble with ffmpeg
+
+TIKTOK / VERTICAL FORMAT
+-------------------------
+- Aspect ratio: "9:16"
+- Duration: 8 seconds
+- Hook the viewer in first 2 seconds — movement, eye contact, or provocative dialogue
+- Veo's speech/dialogue capability is the differentiator — use it as the punchline or hook
+- Lite model works great for standalone vertical content

@@ -1,0 +1,95 @@
+DAILY CAT COMEDY VIDEO SCHEDULE
+================================
+30-day rotation. Loop back to Day 1 after Day 30.
+Format: 9:16 vertical, 8 seconds, Veo 3.1 Lite
+All prompts in weekly-schedule.json for generation.
+
+DAY 1 — Corporate Cat
+An orange tabby in a necktie at a tiny office desk sighs and says "I put in my two weeks but they said I have nine lives worth of PTO to burn first."
+
+DAY 2 — Banjo Cat
+A fluffy gray cat strums a tiny banjo on a porch rocking chair at sunset, playing bluegrass. A second cat walks by, stares, and walks away.
+
+DAY 3 — Cat Food Critic
+A tuxedo cat at a fancy restaurant sniffs wet cat food and says in a French accent "The texture is adequate but I detect notes of disappointment and existential dread." Pushes the bowl away.
+
+DAY 4 — Cat vs Cucumber
+A calico sees a cucumber behind it, narrows its eyes, and says "You think that still works on me?" Picks it up and drops it in the trash.
+
+DAY 5 — DJ Whiskers
+A white Persian cat in headphones drops a beat at a house party. "Meow mix, but make it drop." Bass drops, all the cats go wild.
+
+DAY 6 — Therapist Cat
+A Maine Coon in tiny glasses counsels a golden retriever on a therapy couch. "And how long have you been obsessed with the mailman?" The dog covers its face.
+
+DAY 7 — Lazy Sunday Cat
+A fat orange tabby on the couch refuses to go outside. Says "No." Knocks the remote off the couch without breaking eye contact.
+
+DAY 8 — Cat Mechanic
+A greasy gray tabby slides out from under a car. "Your main problem is you got a mouse in the engine. I already took care of it." Licks its lips.
+
+DAY 9 — Cat Yoga Instructor
+A Siamese cat leads a yoga class of dogs. One falls over, another chews its mat. "This is why I prefer private sessions."
+
+DAY 10 — Barista Cat
+A black cat in a green apron squints at a coffee cup name. "Is this really how you spell Jennifer?" Writes "Gennifurr" on the cup.
+
+DAY 11 — Weather Cat
+An orange tabby in a suit at a weather map. "Expect partly cloudy skies with a 100 percent chance of me knocking your water glass off the nightstand at 3 AM."
+
+DAY 12 — Cat Burglar
+A black cat in a beanie tiptoes toward chicken on the counter. Light flicks on. "This is not what it looks like." Pushes the chicken off anyway.
+
+DAY 13 — Fitness Influencer Cat
+A Bengal cat flexes at the gym. "Day 47 of the grind. Woke up at 4 AM. Ate raw fish. Did 200 box jumps." Immediately lies down and falls asleep.
+
+DAY 14 — Cat Pilot
+A white cat in aviator sunglasses in a cockpit. "We will be cruising at an altitude of whatever that red dot is on the ceiling." Lunges at the overhead panel.
+
+DAY 15 — Opera Cat
+A fluffy white Persian belts out a dramatic operatic meow on a grand stage. A tiny audience of mice gives a standing ovation.
+
+DAY 16 — Cat Real Estate Agent
+A tabby in a blazer stands inside a cardboard box. "Open concept layout with original cardboard finishes. Very sought after." Gets picked up, still talking.
+
+DAY 17 — Gamer Cat Rage Quit
+A gray cat in a gaming chair gets a game over. "I am going to take a break." Smacks the controller off the desk and walks away tail high.
+
+DAY 18 — Cat Traffic Cop
+An orange cat in a reflective vest stops a car. "Do you know how fast you were going?" Driver: "5 miles per hour." Cat whispers: "Too fast."
+
+DAY 19 — Cat Astronaut
+A tabby in a space suit bats a floating water ball in zero gravity. It splashes everywhere. "Houston we have a problem. I knocked the water off the table again."
+
+DAY 20 — Cat Sushi Chef
+A white cat makes one perfect sushi cut. "Twenty years of training for this moment." Another cat eats it in one bite without looking.
+
+DAY 21 — Cat Lifeguard
+A ginger cat in a lifeguard chair watches a rubber duck tip over in a bathtub. Blows whistle. "No running! No splashing!" Bats the duck across the bathroom.
+
+DAY 22 — Cat Lawyer
+A gray cat points at a dog on the witness stand. "The witness clearly ate my clients homework and I have the bite marks to prove it." Hamster judge bangs gavel.
+
+DAY 23 — Cat Personal Trainer
+A Bengal yells at a bulldog struggling with pushups. "My grandmother could do more reps and she is a house cat!" Dog collapses. Cat pats its head gently.
+
+DAY 24 — Cat Stand-Up Comedy
+A black cat at a mic. "So I knocked a glass off the table today." Long pause. "And I would do it again." One dog in the audience laughs hysterically.
+
+DAY 25 — Cat Detective
+A tabby in a trench coat examines a knocked-over houseplant with a magnifying glass. Noir voiceover: "The evidence was everywhere. The suspect showed no remorse."
+
+DAY 26 — Cat Cooking Show
+A calico chef says "Today we are making my famous tuna surprise." Pushes fish off the counter. "The surprise is that it is on the floor now." Jumps after it.
+
+DAY 27 — Cat Uber Driver
+An orange cat at the wheel. "Fast route or scenic?" Passenger picks fast. Cat floors it, car shakes violently. "Five stars please."
+
+DAY 28 — Cat Museum Guard
+A tuxedo cat hisses "Do not touch the art" at a visitor. Then bats the painting off the wall itself. "That was already broken."
+
+DAY 29 — Cat Piano Prodigy
+A white kitten in a tuxedo plays beautiful classical piano, then suddenly slams both paws making a horrible crash and walks offstage. Audience gasps.
+
+DAY 30 — Cat News Anchor
+A Russian Blue behind a news desk. "Breaking news: the red dot has been spotted in the living room. This is not a drill." Eyes go wide, lunges offscreen, papers fly.

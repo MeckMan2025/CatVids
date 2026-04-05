@@ -1,0 +1,7 @@
+node_modules/
+.env
+cron.log
+*.mp4
+**/.wrangler/
+DailyFunnyCat/
+.claude/
