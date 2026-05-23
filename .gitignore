@@ -5,3 +5,5 @@ cron.log
 **/.wrangler/
 DailyFunnyCat/
 .claude/
+
+.DS_Store
